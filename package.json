@@ -1,0 +1,25 @@
+{
+  "name": "ai-company-os-3d-dashboard",
+  "version": "1.0.0",
+  "description": "Isometric AI Company City OS command center with 7 specialized AI Agents, live 6-stage lead pipeline stepper, bilingual AR/EN UI, simulation engine, and lightweight FastAPI/HTTP backend.",
+  "author": "Eng. Ibrahim Elghazaly (م. إبراهيم الغزالي) <https://tantajobs.com>",
+  "license": "MIT",
+  "homepage": "https://tantajobs.com/projects",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/madonamero8-ship-it/ai-company-os-3d-dashboard.git"
+  },
+  "scripts": {
+    "test": "python3 -m unittest discover -s tests -v",
+    "start": "python3 server.py --port 8088",
+    "lint:js": "node --check app.js"
+  },
+  "keywords": [
+    "ai-agents",
+    "multi-agent-system",
+    "isometric-dashboard",
+    "ai-company-os",
+    "arabic-ai",
+    "lead-pipeline"
+  ]
+}

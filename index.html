@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Company City OS — 3D Isometric Command Center</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <h1 id="appTitle">AI Company City OS — 3D Isometric Command Center</h1>
+      <p id="appSubtitle">7 Autonomous Specialized AI Agents · Live Lead Pipeline Orchestration · Real JSON Telemetry</p>
+    </div>
+    <div class="toolbar">
+      <select id="leadSelect" aria-label="Select Enterprise Lead"></select>
+      <button id="runSimBtn" class="primary">Run Simulation</button>
+      <button id="stepBtn">Step Stage</button>
+      <button id="resetBtn">Reset</button>
+      <button id="exportJsonBtn" class="success">Export JSON</button>
+      <button id="langToggleBtn">العربية</button>
+    </div>
+  </header>
+
+  <section class="stepper-panel">
+    <div class="stepper-head">
+      <strong id="pipelineTitle">Live Lead Pipeline: ENTER -> RESEARCH -> PIPELINE -> APPROVAL -> DELIVERY -> RETAIN</strong>
+      <span id="simStatusBadge">IDLE — Ready to dispatch</span>
+    </div>
+    <div class="stepper-track" id="stepperTrack"></div>
+  </section>
+
+  <main class="grid-main">
+    <section class="card">
+      <div class="card-title">
+        <span id="canvasHeading">Isometric AI Company Campus (Click any department tower to inspect)</span>
+        <span id="activePacketCount">7 Agents Online</span>
+      </div>
+      <canvas id="cityCanvas" width="880" height="520"></canvas>
+      <div class="agent-chips" id="agentChips"></div>
+    </section>
+
+    <aside class="card">
+      <div class="card-title">
+        <span id="inspectorHeading">Agent Command Inspector</span>
+        <span id="agentModelTag">LLM Core</span>
+      </div>
+      <div class="inspector-box" id="agentInspector"></div>
+
+      <div class="card-title" style="margin-top: 8px;">
+        <span id="logHeading">Live Orchestration Event Bus</span>
+        <span id="logCount">0 events</span>
+      </div>
+      <div class="log-console" id="logConsole"></div>
+    </aside>
+  </main>
+
+  <footer>
+    Architected by <strong>Eng. Ibrahim Elghazaly (م. إبراهيم الغزالي)</strong> — AI Solutions Lead @ ELARABY Group | Founder @ Learn AI Academy ·
+    <a href="https://tantajobs.com" target="_blank" rel="noopener">tantajobs.com</a> ·
+    <a href="https://tantajobs.com/projects" target="_blank" rel="noopener">Projects</a> ·
+    WhatsApp: +20 109 803 0332
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
